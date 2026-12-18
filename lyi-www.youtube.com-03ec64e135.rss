@@ -30,6 +30,25 @@
     </itunes:owner>
     <itunes:image href="https://yt3.googleusercontent.com/2A8k4i7ppGHDnBwzGHIJZ5an_fvHKJ7NpjwCLXrWk003gBVu_Aknt_Fzf-52nXcUA1cInkg9Mg=s1024-b50-c-k-c0x002980b9-no-rj"/>
 <item>
+      <title><![CDATA[12.16]靠AI辅助，摆摊三天能挣多少钱？]]></title>
+      <itunes:title><![CDATA[12.16]靠AI辅助，摆摊三天能挣多少钱？]]></itunes:title>
+      <itunes:author><![CDATA[林亦LYi]]></itunes:author>
+      <itunes:summary>
+        <![CDATA[https://www.youtube.com/watch?v=coqw4kws480
+这次我们在深圳街头摆了三天地摊，从选址、选品、3D 建模、打印到定价复盘，几乎全听 AI 指挥。当AI遇上真实市场，一场意想不到的商业实验开始了......]]>
+      </itunes:summary>
+      <description>
+        <![CDATA[https://www.youtube.com/watch?v=coqw4kws480
+这次我们在深圳街头摆了三天地摊，从选址、选品、3D 建模、打印到定价复盘，几乎全听 AI 指挥。当AI遇上真实市场，一场意想不到的商业实验开始了......]]>
+      </description>
+      <content:encoded><![CDATA[<pre>https://www.youtube.com/watch?v=coqw4kws480
+这次我们在深圳街头摆了三天地摊，从选址、选品、3D 建模、打印到定价复盘，几乎全听 AI 指挥。当AI遇上真实市场，一场意想不到的商业实验开始了......</pre>]]></content:encoded>
+      <itunes:image href="https://i.ytimg.com/vi/coqw4kws480/hqdefault.jpg"/>
+      <enclosure url="https://democwise2016.github.io/action-UT-Podcast/lyi-www.youtube.com-03ec64e135/20261216-coqw4kws480.mp3" type="audio/mpeg" length="620" />
+      <itunes:duration>620</itunes:duration>
+      <guid isPermaLink="false">https://democwise2016.github.io/action-UT-Podcast/lyi-www.youtube.com-03ec64e135/20261216-coqw4kws480.mp3</guid>
+      <pubDate>2026-12-16T12:12:02.000Z</pubDate>
+    </item><item>
       <title><![CDATA[12.11]我们起底了AI变现产业]]></title>
       <itunes:title><![CDATA[12.11]我们起底了AI变现产业]]></itunes:title>
       <itunes:author><![CDATA[林亦LYi]]></itunes:author>
@@ -67,24 +86,5 @@ AI 大战生死牌桌！到底是赌狗还是赌神？！</pre>]]></content:enco
       <itunes:duration>719</itunes:duration>
       <guid isPermaLink="false">https://democwise2016.github.io/action-UT-Podcast/lyi-www.youtube.com-03ec64e135/20261204-owRj-dBZscA.mp3</guid>
       <pubDate>2026-12-04T11:46:56.000Z</pubDate>
-    </item><item>
-      <title><![CDATA[11.20]啥是鸿蒙 AI 阔直板？]]></title>
-      <itunes:title><![CDATA[11.20]啥是鸿蒙 AI 阔直板？]]></itunes:title>
-      <itunes:author><![CDATA[林亦LYi]]></itunes:author>
-      <itunes:summary>
-        <![CDATA[https://www.youtube.com/watch?v=NyA821BFsdU
-能帮你想、替你做事的随身 AI 助理，被这块华为星芒阔直板先实现了吗？]]>
-      </itunes:summary>
-      <description>
-        <![CDATA[https://www.youtube.com/watch?v=NyA821BFsdU
-能帮你想、替你做事的随身 AI 助理，被这块华为星芒阔直板先实现了吗？]]>
-      </description>
-      <content:encoded><![CDATA[<pre>https://www.youtube.com/watch?v=NyA821BFsdU
-能帮你想、替你做事的随身 AI 助理，被这块华为星芒阔直板先实现了吗？</pre>]]></content:encoded>
-      <itunes:image href="https://i.ytimg.com/vi/NyA821BFsdU/hqdefault.jpg"/>
-      <enclosure url="https://democwise2016.github.io/action-UT-Podcast/lyi-www.youtube.com-03ec64e135/20261120-NyA821BFsdU.mp3" type="audio/mpeg" length="479" />
-      <itunes:duration>479</itunes:duration>
-      <guid isPermaLink="false">https://democwise2016.github.io/action-UT-Podcast/lyi-www.youtube.com-03ec64e135/20261120-NyA821BFsdU.mp3</guid>
-      <pubDate>2026-11-20T13:38:29.000Z</pubDate>
     </item></channel>
 </rss>
